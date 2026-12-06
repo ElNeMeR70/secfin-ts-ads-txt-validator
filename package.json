@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-ads-txt-validator",
+  "version": "1.0.0",
+  "description": "Parses and validates IAB `ads.txt` / `app-ads.txt` lines for AdSense/AdMob integrity.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
